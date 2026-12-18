@@ -25,6 +25,10 @@ Hataları düzelttiğinde siten **birebir bu görüntülere** benzemeli. Takıld
 
 ![Olması gereken iletişim sayfası](onizleme/olmasi-gereken-iletisim.jpg)
 
+### Ana sayfa — mobil, 390px (olması gereken)
+
+<img src="onizleme/olmasi-gereken-mobil.jpg" alt="Olması gereken mobil görünüm" width="300">
+
 ### Şu anki hatalı hâli
 
 Projeyi ilk açtığında karşına çıkacak görüntü:
