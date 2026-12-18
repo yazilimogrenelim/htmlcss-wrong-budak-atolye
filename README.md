@@ -13,17 +13,25 @@ Bu hafta sonu ödevinin iki aşaması var:
 
 ---
 
-## Önizleme
+## Önizleme — Sitenin hatasız hâli nasıl olmalı?
 
-**Şu anki (hatalı) hâli:**
+Hataları düzelttiğinde siten **birebir bu görüntülere** benzemeli. Takıldığında bu görsellerle kendi ekranını karşılaştır.
 
-![Hatalı ana sayfa](onizleme/hatali.jpg)
-
-**Düzeltildikten sonra olması gereken hâli:**
+### Ana sayfa — masaüstü (olması gereken)
 
 ![Olması gereken ana sayfa](onizleme/olmasi-gereken.jpg)
 
-İletişim sayfasının hatalı ve olması gereken hâli de `onizleme/` klasöründe.
+### İletişim sayfası — masaüstü (olması gereken)
+
+![Olması gereken iletişim sayfası](onizleme/olmasi-gereken-iletisim.jpg)
+
+### Şu anki hatalı hâli
+
+Projeyi ilk açtığında karşına çıkacak görüntü:
+
+![Hatalı ana sayfa](onizleme/hatali.jpg)
+
+![Hatalı iletişim sayfası](onizleme/hatali-iletisim.jpg)
 
 > Not: Önizlemelerde yazı tipleri biraz farklı görünebilir. Sen siteyi internete bağlıyken açtığında Google Fonts yazı tipleri yüklenecek.
 
@@ -61,7 +69,7 @@ htmlcss-wrong-budak-atolye/
 1. Projeyi bilgisayarına indir:
 
    ```bash
-   git clone https://github.com/goknurgurz/htmlcss-wrong-budak-atolye.git
+   git clone https://github.com/yazilimogrenelim/htmlcss-wrong-budak-atolye.git
    ```
 
 2. Klasörü **VS Code** ile aç.
